@@ -68,9 +68,8 @@ Every developer wants to contribute to open-source software to build real-world 
 
 4. Open your browser 
    
-'gitquest-ten.vercel.app'.
+'https://gitquest-ten.vercel.app/'
 
----
 
 ##  Screenshots & Demo
 
