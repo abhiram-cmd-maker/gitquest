@@ -1,4 +1,4 @@
-# ⚡ GitQuest — Open Source Contribution Finder
+#  GitQuest — Open Source Contribution Finder
 
 > Discover curated, beginner-friendly GitHub issues tailored to your tech stack with smart difficulty estimation and resolution time predictions.
 
@@ -9,7 +9,7 @@
 
 ---
 
-## 🎯 Problem Solved
+##  Problem Solved
 
 Every developer wants to contribute to open-source software to build real-world experience, but faces two common hurdles:
 1. **Difficulty finding relevant issues** matching their specific skill set (React, Python, TypeScript, Rust, Go, etc.).
@@ -19,20 +19,20 @@ Every developer wants to contribute to open-source software to build real-world 
 
 ---
 
-## ✨ Key Features
+##  Key Features
 
-- 🔍 **Skill-Based Issue Filtering**: Filter issues instantly by technology tags (React, TypeScript, Python, Rust, Go, Vue, Node.js, C++).
-- 🧠 **Smart Difficulty Estimator**: Analyzes label sentiment, comment count depth, code block traces, and repository stargazers to output score ratings (1-5★) and resolution time estimates (`~15-30m`, `~45m`, `~1-2h`, `~3h+`).
-- 🔑 **GitHub PAT Integration**: Supports optional Personal Access Token (PAT) configuration to raise GitHub API rate limits to 5,000 req/hr, with automatic fallback protection.
-- ⚡ **1-Click Setup & PR Helpers**:
+-  **Skill-Based Issue Filtering**: Filter issues instantly by technology tags (React, TypeScript, Python, Rust, Go, Vue, Node.js, C++).
+-  **Smart Difficulty Estimator**: Analyzes label sentiment, comment count depth, code block traces, and repository stargazers to output score ratings (1-5★) and resolution time estimates (`~15-30m`, `~45m`, `~1-2h`, `~3h+`).
+-  **GitHub PAT Integration**: Supports optional Personal Access Token (PAT) configuration to raise GitHub API rate limits to 5,000 req/hr, with automatic fallback protection.
+-  **1-Click Setup & PR Helpers**:
   - Auto-generated `git clone` commands ready to paste into terminal.
   - Maintainer assignment comment template generator.
-- 🔖 **Saved Contributions Board**: Bookmark issues to browser `localStorage` and track contribution progress (*Saved* → *Working On It* → *PR Submitted* → *Merged*).
-- 🎨 **Modern Cyberpunk UI**: Sleek dark glassmorphic interface with micro-animations and skeleton loading shimmers.
+-  **Saved Contributions Board**: Bookmark issues to browser `localStorage` and track contribution progress (*Saved* → *Working On It* → *PR Submitted* → *Merged*).
+-  **Modern Cyberpunk UI**: Sleek dark glassmorphic interface with micro-animations and skeleton loading shimmers.
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **Frontend Core**: React 18, JSX
 - **Build Tool**: Vite 5
@@ -42,7 +42,7 @@ Every developer wants to contribute to open-source software to build real-world 
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Prerequisites
 - Node.js (v18 or higher)
@@ -70,13 +70,13 @@ Every developer wants to contribute to open-source software to build real-world 
 
 ---
 
-## 📸 Screenshots & Demo
+##  Screenshots & Demo
 
 *(Add your application screenshots here)*
 
 ---
 
-## 📝 License
+##  License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 "# gitquest" 
