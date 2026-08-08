@@ -66,13 +66,18 @@ Every developer wants to contribute to open-source software to build real-world 
    npm run dev
    ```
 
-4. Open your browser and navigate to `http://localhost:3000`.
+4. Open your browser 
+   
+'gitquest-ten.vercel.app'.
 
 ---
 
 ##  Screenshots & Demo
 
-*(Add your application screenshots here)*
+<img width="1908" height="900" alt="Screenshot 2026-08-08 105508" src="https://github.com/user-attachments/assets/cd5ea4e9-0cd8-45fa-a591-2bb45dbb3da9" />
+<img width="1918" height="902" alt="Screenshot 2026-08-08 105540" src="https://github.com/user-attachments/assets/4f345cb1-3fa7-4264-b0a3-00c9cd2d420c" />
+
+
 
 ---
 
